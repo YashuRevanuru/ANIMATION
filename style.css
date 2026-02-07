@@ -1,0 +1,178 @@
+.lenear {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: larger;
+    border-radius: 15px;
+    width: 100px;
+    height: 100px;
+    margin-bottom: 10px;
+    animation: moveBox 4s infinite;
+    animation-delay: 2s;
+    animation-timing-function: linear;
+}
+
+.ease {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: larger;
+    border-radius: 15px;
+    margin-bottom: 10px;
+    width: 100px;
+    height: 100px;
+    animation: moveBoxease 4s infinite;
+    animation-delay: 2s;
+    animation-timing-function: ease;
+}
+
+.ease-in {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: larger;
+    border-radius: 15px;
+    margin-bottom: 10px;
+    width: 100px;
+    height: 100px;
+    animation: moveBoxeaseIn 4s infinite;
+    animation-delay: 2s;
+    animation-timing-function: ease-in;
+}
+
+.ease-out {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: larger;
+    border-radius: 15px;
+    margin-bottom: 10px;
+    width: 100px;
+    height: 100px;
+    animation: moveBoxeaseOut 4s infinite;
+    animation-delay: 2s;
+    animation-timing-function: ease-out;
+}
+
+.ease-in-out {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: larger;
+    border-radius: 15px;
+    margin-bottom: 10px;
+    width: 100px;
+    height: 100px;
+    animation: moveBoxeaseInOut 4s infinite;
+    animation-delay: 2s;
+    animation-timing-function: ease-in-out;
+}
+
+/* timing function
+
+   linear - Uniform Speed
+   ease - Slow Start and End
+   ease-in - 
+   ease-out - 
+   ease-in-out - 
+*/
+
+@keyframes moveBox {
+    0% {
+        background: red;
+        color: white;
+        transform: translateX(0);
+    }
+
+    50% {
+        background: yellow;
+        color: darkred;
+        transform: translateX(400px);
+    }
+
+    100% {
+        background: red;
+        color: white;
+        transform: translateX(0);
+    }
+}
+
+@keyframes moveBoxease {
+    0% {
+        background: red;
+        color: white;
+        transform: translateX(0);
+    }
+
+    50% {
+        background: yellow;
+        color: darkred;
+        transform: translateX(400px);
+    }
+
+    100% {
+        background: red;
+        color: white;
+        transform: translateX(0);
+    }
+}
+
+@keyframes moveBoxeaseIn {
+    0% {
+        background: red;
+        color: white;
+        transform: translateX(0);
+    }
+
+    50% {
+        background: yellow;
+        color: darkred;
+        transform: translateX(400px);
+    }
+
+    100% {
+        background: red;
+        color: white;
+        transform: translateX(0);
+    }
+}
+
+@keyframes moveBoxeaseOut {
+    0% {
+        background: red;
+        color: white;
+        transform: translateX(0);
+    }
+
+    50% {
+        background: yellow;
+        color: darkred;
+        transform: translateX(400px);
+    }
+
+    100% {
+        background: red;
+        color: white;
+        transform: translateX(0);
+    }
+}
+
+@keyframes moveBoxeaseInOut {
+    0% {
+        background: red;
+        color: white;
+        transform: translateX(0);
+    }
+
+    50% {
+        background: yellow;
+        color: darkred;
+        transform: translateX(400px);
+    }
+
+    100% {
+        background: red;
+        color: white;
+        transform: translateX(0);
+    }
+}
